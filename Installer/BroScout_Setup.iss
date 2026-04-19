@@ -35,13 +35,11 @@ OutputBaseFilename=BroScout_Setup
 Compression=lzma2/ultra64
 SolidCompression=yes
 ; 64-bit
-ArchitecturesAllowed=x64compatible
-ArchitecturesInstallIn64BitMode=x64compatible
+ArchitecturesAllowed=x64
+ArchitecturesInstallIn64BitMode=x64
 ; Görsel ayarlar
 SetupIconFile=..\Resources\app_icon.ico
 WizardStyle=modern
-WizardImageFile=compiler:WizModernImage-IS.bmp
-WizardSmallImageFile=compiler:WizModernSmallImage-IS.bmp
 ; Kaldırma ayarları
 UninstallDisplayIcon={app}\{#MyAppExeName}
 UninstallDisplayName={#MyAppName}
@@ -52,8 +50,7 @@ MinVersion=10.0
 Name: "turkish"; MessagesFile: "compiler:Languages\Turkish.isl"
 
 [Tasks]
-Name: "desktopicon"; Description: "Masaüstüne kısayol oluştur"; GroupDescription: "Ek görevler:"; Flags: checked
-Name: "quicklaunchicon"; Description: "Görev çubuğuna sabitle"; GroupDescription: "Ek görevler:"
+Name: "desktopicon"; Description: "Masaustune kisayol olustur"; GroupDescription: "Ek gorevler:"
 
 [Files]
 ; Publish klasöründeki tüm dosyalar
