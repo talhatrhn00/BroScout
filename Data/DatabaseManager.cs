@@ -10,7 +10,12 @@ public class DatabaseManager : IDisposable
 
     public DatabaseManager(string dbPath = "broscout.db")
     {
-        var fullPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, dbPath);
+        // Veritabanını kullanıcının AppData klasörüne kaydet (Program Files'a yazılamaz)
+        var appDataDir = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+            "BroScout");
+        Directory.CreateDirectory(appDataDir);
+        var fullPath = Path.Combine(appDataDir, dbPath);
         _connectionString = $"Data Source={fullPath}";
     }
 
