@@ -1,0 +1,19 @@
+# Build çıktıları
+bin/
+obj/
+
+# Installer çıktısı
+Installer/Output/
+
+# Veritabanı dosyası (kullanıcıda oluşur)
+*.db
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Geçici dosyalar
+*.tmp
+*.log
+BroScout_Export_*.csv
